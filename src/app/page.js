@@ -12,6 +12,7 @@ export default function Home() {
         </p>
         <Link href="/carlos">Ir para Carlos</Link>
         <Link href="/planetas">Ir para planetas</Link>
+        <Link href="/paises">Ir para paises</Link>
         <div>
           <a
             href="https://vercel.com?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
@@ -24,7 +25,7 @@ export default function Home() {
               alt="Joao Carlos"
               className={styles.vercelLogo}
               width={120}
-              height={155}
+              height={120}
               priority
             />
           </a>
