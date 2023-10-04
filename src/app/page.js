@@ -10,7 +10,8 @@ export default function Home() {
           Na verdade sou o carlinhos e mando nisso!&nbsp;
           <code className={styles.code}>src/app/page.js</code>
         </p>
-        <Link href="/carlos">Ir para Outra pagina</Link>
+        <Link href="/carlos">Ir para Carlos</Link>
+        <Link href="/planetas">Ir para planetas</Link>
         <div>
           <a
             href="https://vercel.com?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
@@ -23,7 +24,7 @@ export default function Home() {
               alt="Joao Carlos"
               className={styles.vercelLogo}
               width={120}
-              height={120}
+              height={155}
               priority
             />
           </a>
