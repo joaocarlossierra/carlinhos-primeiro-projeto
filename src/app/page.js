@@ -7,7 +7,7 @@ export default function Home() {
     <main className={styles.main}>
       <div className={styles.description}>
         <p>
-          Na verdade sou o carlinhos e mando nisso!&nbsp;
+          sou o carlinhos e mando nisso!&nbsp;
           <code className={styles.code}>src/app/page.js</code>
         </p>
         <Link href="/carlos">Ir para Carlos</Link>
@@ -19,12 +19,12 @@ export default function Home() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            By{' '}
+            Feito por{' '}
             <Image
               src="/images/joao_perfil.jpg"
               alt="Joao Carlos"
               className={styles.vercelLogo}
-              width={120}
+              width={135}
               height={120}
               priority
             />
@@ -37,8 +37,8 @@ export default function Home() {
           className={styles.logo}
           src="/images/joao_perfil.jpg"
           alt="Next.js Logo"
-          width={320}
-          height={320}
+          width={1280}
+          height={1280}
           priority
         />
       </div>

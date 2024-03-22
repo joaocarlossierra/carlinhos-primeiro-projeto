@@ -5,11 +5,11 @@ export default function Home() {
   return (
     <main className={styles.main}>
       <Link href="/">Voltar</Link>
-      <div className={styles.description}>
+      <div>
         <p>
-          Outra pagina
+          Outra pagina:
         </p>
-        
+        Aqui e uma pagina que ta vazia kkk
       </div>
     </main>
   )

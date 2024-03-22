@@ -22,7 +22,7 @@ export default async function Home() {
       <Link href="/">Voltar</Link>
       <table border="1">
         <tr>
-          <td width="60">Sigla</td>
+          <td width="172">Sigla do pais</td>
           <td>Nome do Pais</td>
           <td>Nome ingles</td>
           <td>Nacionalidade</td>
