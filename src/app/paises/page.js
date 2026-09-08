@@ -2,6 +2,20 @@ import Link from 'next/link'
 import styles from '../page.module.css'
 import Image from 'next/image';
 
+export const metadata = {
+  title: 'Países',
+  description:
+    'Lista de países do mundo com sigla, nome e gentílico, montada a partir de dados públicos.',
+  alternates: { canonical: '/paises' },
+  openGraph: {
+    title: 'Países — siglas e gentílicos',
+    description:
+      'Lista de países do mundo com sigla, nome e gentílico, montada a partir de dados públicos.',
+    url: '/paises',
+  },
+}
+
+
 // export async function getStaticProps() {
 //   const response = await fetch('https://github.com/Lazzaro83/Solar-System/blob/master/planets.json')
 //   const paises = await response.json();
@@ -20,7 +34,7 @@ export default async function Home() {
     <main className={styles.main}>
       <h1>paises</h1>
       <Link href="/">Voltar</Link>
-      <table border="1">
+      <div className="tabela-scroll"><table border="1">
         <tr>
           <td width="172">Sigla do pais</td>
           <td>Nome do Pais</td>
@@ -35,7 +49,7 @@ export default async function Home() {
             <td>{pais.gentilico}</td>
           </tr>
         ))}
-      </table>
+      </table></div>
     </main>
   )
 }
