@@ -105,3 +105,24 @@ a {
     color-scheme: dark;
   }
 }
+
+/* Tabela larga não pode esticar a página no celular: rola dentro da própria
+   caixa. Usado nas páginas /planetas, /paises e /idade-de-todo-mundo. */
+.tabela-scroll {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.tabela-scroll table {
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.tabela-scroll td,
+.tabela-scroll th {
+  padding: 0.4rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+}

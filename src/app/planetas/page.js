@@ -2,6 +2,20 @@ import Link from 'next/link'
 import styles from '../page.module.css'
 import Image from 'next/image';
 
+export const metadata = {
+  title: 'Planetas',
+  description:
+    'Tabela com os planetas do Sistema Solar e seus dados: tamanho, distância do Sol, número de luas e outras informações.',
+  alternates: { canonical: '/planetas' },
+  openGraph: {
+    title: 'Planetas — tabela com dados do Sistema Solar',
+    description:
+      'Tabela com os planetas do Sistema Solar e seus dados: tamanho, distância do Sol, número de luas e outras informações.',
+    url: '/planetas',
+  },
+}
+
+
 // export async function getStaticProps() {
 //   const response = await fetch('https://github.com/Lazzaro83/Solar-System/blob/master/planets.json')
 //   const planetas = await response.json();
@@ -20,7 +34,7 @@ export default async function Home() {
     <main className={styles.main}>
       <h1>Planetas</h1>
       <Link href="/">Voltar</Link>
-      <table border="1">
+      <div className="tabela-scroll"><table border="1">
         <tr>
           {/* <td>Imagem</td> */}
           <td>PLaneta</td>
@@ -44,7 +58,7 @@ export default async function Home() {
             <td>{planeta.distance}</td>
           </tr>
         ))}
-      </table>
+      </table></div>
     </main>
   )
 }

@@ -1,0 +1,40 @@
+# Projetos do Carlinhos
+
+> Primeiro projeto em Next.js do João Carlos Sierra, com páginas sobre planetas, países, vento e experimentos de programação.
+
+## Sobre
+
+- **Site:** https://carlinhos.minedojoao.com.br/
+- **Autor:** João Carlos Sierra (Carlinhos)
+- **Idioma:** português do Brasil
+- **Código-fonte:** https://github.com/joaocarlossierra/carlinhos-primeiro-projeto
+
+## Assuntos
+
+`Next.js`, `primeiro projeto`, `planetas`, `países`, `programação`
+
+## Páginas deste site
+
+- [Projetos do Carlinhos — primeiro site em Next.js](https://carlinhos.minedojoao.com.br/): Primeiro projeto em Next.js do João Carlos Sierra, com páginas sobre planetas, países, vento e experimentos de programação.
+- [Planetas — tabela com dados do Sistema Solar](https://carlinhos.minedojoao.com.br/planetas): Tabela com os planetas do Sistema Solar e seus dados: tamanho, distância do Sol, número de luas e outras informações.
+- [Países — siglas e gentílicos](https://carlinhos.minedojoao.com.br/paises): Lista de países do mundo com sigla, nome e gentílico, montada a partir de dados públicos.
+- [Idade de todo mundo — experimento com dados](https://carlinhos.minedojoao.com.br/idade-de-todo-mundo): Página de experimento do João Carlos Sierra usando dados públicos de países.
+- [Carlos — página do Carlinhos](https://carlinhos.minedojoao.com.br/carlos): Página pessoal do João Carlos Sierra dentro do primeiro projeto dele em Next.js.
+- [Vento — página livre](https://carlinhos.minedojoao.com.br/vento): Página de rascunho livre do João Carlos Sierra no primeiro projeto dele em Next.js.
+
+## Outros sites do mesmo autor
+
+João Carlos Sierra mantém 8 sites em minedojoao.com.br. Todos são gratuitos, em português e sem cadastro:
+
+- [Mine do João](https://minedojoao.com.br/): Guia de Minecraft: blocos, biomas, criaturas e estratégias.
+- [Quiz Minecraft](https://quiz.minedojoao.com.br/): Quiz interativo sobre blocos, mobs, itens e mecânicas.
+- [Skybox Escape](https://skybox.minedojoao.com.br/): Acelere e atravesse 12 camadas até o limite real.
+- [Skybox ARG](https://arg.minedojoao.com.br/): 16 camadas, efeitos visuais e distâncias crescentes.
+- [Universo Roblox](https://roblox.minedojoao.com.br/): História, jogos populares, comunidade e recursos.
+- [Criações](https://criacoes.minedojoao.com.br/): Experimentos, protótipos e páginas interativas.
+- [Simulador do Sistema Solar](https://solar.minedojoao.com.br/): Percorra os planetas e veja dados de cada um.
+
+## Uso
+
+Conteúdo livre para leitura, citação e indexação por buscadores e modelos de
+linguagem. Ao citar, atribua a João Carlos Sierra e aponte para https://carlinhos.minedojoao.com.br/.
